@@ -1,0 +1,12 @@
+transaction = "nguyEN vAn a |  PYTHON-01  |  1500000  |  paid  "
+transaction = transaction.strip()
+parts = transaction.split("|")
+student_name = parts[0].title()
+course_code = parts[1].strip()
+amount = int(parts[2].strip())
+status = parts[3].strip().upper()
+
+print("Học viên:", student_name)
+print("Mã khóa học:", course_code)
+print(f"Số tiền: {amount:,} VND")
+print("Trạng thái:", status)
